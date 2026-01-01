@@ -60,7 +60,7 @@
     <dependency>
       <groupId>org.jenkins-ci.plugins</groupId>
       <artifactId>credentials</artifactId>
-      <version>1419.v2337d1ceceef</version>
+      <version>1460.v48765a_c7d849</version>
     </dependency>
     <!-- https://plugins.jenkins.io/plain-credentials/ -->
     <dependency>
